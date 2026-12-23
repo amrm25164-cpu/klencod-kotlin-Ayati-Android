@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ayati_bg_dark">#06130E</color>
+    <color name="ayati_surface_dark">#0D2118</color>
+    <color name="ayati_surface_elevated">#122C20</color>
+    <color name="ayati_green_primary">#1F6F50</color>
+    <color name="ayati_green_bright">#2E9B70</color>
+    <color name="ayati_gold">#D4AF37</color>
+    <color name="ayati_gold_soft">#E6C96E</color>
+    <color name="ayati_text_primary">#F4F7F5</color>
+    <color name="ayati_text_secondary">#A6BDB2</color>
+    <color name="ayati_error">#E06C6C</color>
+</resources>
